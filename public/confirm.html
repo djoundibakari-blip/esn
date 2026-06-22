@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect'In - Email envoyé</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <section class="info-section">
+            <div class="logo">
+                <span class="logo-icon"></span>
+                <span class="logo-text">Connect'In</span>
+            </div>
+            <div class="info-content">
+                <p class="tagline">INTERNAL PLATFORM</p>
+                <h1>Connect, collaborate and grow together.</h1>
+                <ul class="features">
+                    <li>
+                        <div class="icon-box">👥</div>
+                        <div>
+                            <strong>Your team, all in one place</strong>
+                            <p>Connect with colleagues across every department.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <footer class="info-footer">
+                <p>© 2026 Connect'In · Internal use only</p>
+            </footer>
+        </section>
+
+        <section class="form-section">
+            <div class="login-card confirmation-card">
+                <div class="header-icon">
+                    <div class="icon-circle success-bg">✨</div>
+                </div>
+
+                <h2>Check your email</h2>
+                <p class="subtitle">
+                    We've sent a password reset link to <strong>you@company.com</strong>. <br><br>
+                    Please check your inbox and follow the instructions to create a new password.
+                </p>
+
+                <div class="action-area">
+                    <a href="index.html" class="btn-primary">Return to sign in</a>
+                </div>
+
+                <p class="footer-link">
+                    Didn't receive the email? <br>
+                    <a href="#">Check your spam folder</a> or <a href="#">try again</a>.
+                </p>
+            </div>
+        </section>
+    </div>
+</body>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script>
+    document.getElementById('login-form').addEventListener('submit', login);
+</script>
+</html

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect'In - Feed</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="app-body">
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon" style="background-color: var(--primary-color);"></span>
+            <span class="logo-text" style="color: var(--primary-color);">Connect'In</span>
+            <div class="nav-search">
+                <span>🔍</span>
+                <input type="text" placeholder="Rechercher des collègues...">
+            </div>
+        </div>
+        <ul class="nav-icons">
+            <li><a href="feed.html" class="active"><span class="icon">🏠</span>Accueil</a></li>
+            <li><a href="groups.html"><span class="icon">👥</span>Groupes</a></li>
+            <li><a href="messaging.html"><span class="icon">💬</span>Messages</a></li>
+            <li><a href="profile.html"><img src="https://i.pravatar.cc/150?img=11" class="avatar-nav">Profil</a></li>
+        </ul>
+    </nav>
+
+    <main class="app-container-grid">
+        
+        <aside class="left-sidebar">
+            <div class="card profile-sidebar">
+                <div class="cover-photo"></div>
+                <div class="profile-info">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Mon Avatar" class="avatar-large">
+                    <h3>John Doe</h3>
+                    <p>Développeur Front-End</p>
+                </div>
+            </div>
+        </aside>
+
+        <section class="main-feed">
+            <div class="card card-padding create-post" style="flex-direction: column; align-items: stretch;">
+                <form id="create-post-form" style="width: 100%;">
+                    <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                        <img src="https://i.pravatar.cc/150?img=11" class="avatar-nav" style="width: 48px; height: 48px;">
+                        <input type="text" id="post-content-input" class="create-post-input" placeholder="Commencer un post..." required>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding-left: 58px;">
+                        <input type="file" id="post-image-input" accept="image/png, image/jpeg, image/jpg" style="font-size: 0.8rem; color: var(--text-muted);">
+                        <button type="submit" class="btn-primary" style="width: auto; padding: 8px 20px;">Publier</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="posts-container">
+                <p style="text-align: center; color: var(--text-muted); padding: 20px;">Chargement des posts...</p>
+            </div>
+        </section>
+
+        <aside class="right-sidebar">
+            <div class="card card-padding">
+                <h3 style="font-size: 1rem; margin-bottom: 15px;">Mes Groupes</h3>
+                <ul style="list-style: none;">
+                    <li style="margin-bottom: 10px; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;">
+                        <span style="background: var(--bg-light); padding: 5px; border-radius: 4px;">💻</span> Dev Team
+                    </li>
+                    <li style="margin-bottom: 10px; font-size: 0.9rem; display: flex; align-items: center; gap: 10px;">
+                        <span style="background: var(--bg-light); padding: 5px; border-radius: 4px;">🎯</span> Projet Alpha
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+</body>
+<script src="js/api.js"></script>
+<script src="js/posts.js"></script> 
+</html>

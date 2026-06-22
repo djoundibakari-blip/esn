@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connect'In - Messagerie</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="app-body">
+    
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-icon" style="background-color: var(--primary-color);"></span>
+            <span class="logo-text" style="color: var(--primary-color);">Connect'In</span>
+        </div>
+        <ul class="nav-icons">
+            <li><a href="feed.html"><span class="icon">🏠</span>Accueil</a></li>
+            <li><a href="messaging.html" class="active"><span class="icon">💬</span>Messages</a></li>
+            <li><a href="profile.html"><img src="https://i.pravatar.cc/150?img=11" class="avatar-nav">Profil</a></li>
+        </ul>
+    </nav>
+
+    <main style="max-width: 1128px; margin: 25px auto; padding: 0 20px;">
+        <div class="messaging-container">
+            <div class="conversations-list">
+                <div style="padding: 15px; border-bottom: 1px solid var(--border-color); background: white; font-weight: bold;">
+                    Conversations
+                </div>
+                
+                <div class="conversation-item active" onclick="changeChat('Alice Durand', 'Ok, ça marche pour moi !', this)">
+                    <img src="https://i.pravatar.cc/150?img=32" class="avatar-small">
+                    <div>
+                        <span style="font-weight: 600; font-size: 0.9rem; display: block;">Alice Durand</span>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Ok, ça marche pour moi !</span>
+                    </div>
+                </div>
+                
+                <div class="conversation-item" onclick="changeChat('Marc Lemoine', 'Tu as vu le mail ?', this)">
+                    <img src="https://i.pravatar.cc/150?img=15" class="avatar-small">
+                    <div>
+                        <span style="font-weight: 600; font-size: 0.9rem; display: block;">Marc Lemoine</span>
+                        <span style="font-size: 0.8rem; color: var(--text-muted);">Tu as vu le mail ?</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-area">
+                <div class="chat-header" id="chat-header-name">Alice Durand</div>
+                <div class="chat-messages" id="chat-messages-container">
+                    </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Écrivez un message..." style="flex: 1; border-radius: 20px; border: 1px solid var(--border-color); padding: 0 15px;">
+                    <button class="btn-primary" id="send-btn" style="width: auto; padding: 10px 20px; border-radius: 20px;">Envoyer</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/messaging.js"></script>
+</body>
+</html>

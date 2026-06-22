@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect'In - Mot de passe oublié</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <section class="info-section">
+            <div class="logo">
+                <span class="logo-icon"></span>
+                <span class="logo-text">Connect'In</span>
+            </div>
+            <div class="info-content">
+                <p class="tagline">INTERNAL PLATFORM</p>
+                <h1>Connect, collaborate and grow together.</h1>
+                <p class="description">
+                    This space is built on respect, professionalism and meaningful exchange. 
+                    Your contributions make the difference.
+                </p>
+                <ul class="features">
+                    <li>
+                        <div class="icon-box">👥</div>
+                        <div>
+                            <strong>Your team, all in one place</strong>
+                            <p>Connect with colleagues across every department and location.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box">💬</div>
+                        <div>
+                            <strong>Direct, meaningful communication</strong>
+                            <p>Share ideas, ask questions, and celebrate wins together.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box">✨</div>
+                        <div>
+                            <strong>A culture of respect</strong>
+                            <p>A professional space where every voice is heard and valued.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <footer class="info-footer">
+                <p>© 2026 Connect'In · Internal use only</p>
+                <a href="#">Internal Rules & Guidelines →</a>
+            </footer>
+        </section>
+
+        <section class="form-section">
+            <div class="login-card">
+                <a href="#" class="back-link">
+                    <span class="arrow">←</span> Back to sign in
+                </a>
+
+                <div class="header-icon">
+                    <div class="icon-circle">📩</div>
+                </div>
+
+                <h2>Forgot your password?</h2>
+                <p class="subtitle">No worries — enter your professional email and we'll send you a secure link to reset your password.</p>
+
+                <form>
+                    <div class="input-group">
+                        <label>Professional email</label>
+                        <input type="email" placeholder="you@company.com">
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-forgot">Send reset link</button>
+                </form>
+
+                <p class="footer-link">Remembered your password? <a href="#">Sign in</a></p>
+            </div>
+        </section>
+    </div>
+</body>
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script>
+    document.getElementById('login-form').addEventListener('submit', login);
+</script>
+</html>

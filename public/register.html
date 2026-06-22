@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect'In - Créer un compte</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-container">
+        <section class="info-section">
+            <div class="logo">
+                <span class="logo-icon"></span>
+                <span class="logo-text">Connect'In</span>
+            </div>
+            <div class="info-content">
+                <p class="tagline">INTERNAL PLATFORM</p>
+                <h1>Connect, collaborate and grow together.</h1>
+                <p class="description">
+                    This space is built on respect, professionalism and meaningful exchange. 
+                    Your contributions make the difference.
+                </p>
+                <ul class="features">
+                    <li>
+                        <div class="icon-box">👥</div>
+                        <div>
+                            <strong>Your team, all in one place</strong>
+                            <p>Connect with colleagues across every department and location.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box">💬</div>
+                        <div>
+                            <strong>Direct, meaningful communication</strong>
+                            <p>Share ideas, ask questions, and celebrate wins together.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box">✨</div>
+                        <div>
+                            <strong>A culture of respect</strong>
+                            <p>A professional space where every voice is heard and valued.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <footer class="info-footer">
+                <p>© 2026 Connect'In · Internal use only</p>
+                <a href="#">Internal Rules & Guidelines →</a>
+            </footer>
+        </section>
+
+        <section class="form-section">
+            <div class="login-card registration-card">
+                <h2>Create your account</h2>
+                <p class="subtitle">Join your company's professional network</p>
+
+                <form id="register-form">
+                    <div class="input-group">
+                        <label>Professional email <span class="required">*</span></label>
+                        <input type="email" id="reg-email" placeholder="you@company.com" required>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>First name <span class="required">*</span></label>
+                            <input type="text" id="reg-firstname" placeholder="John" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Last name <span class="required">*</span></label>
+                            <input type="text" id="reg-lastname" placeholder="Doe" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Job title</label>
+                        <input type="text" id="reg-job" placeholder="Software Engineer">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone number</label>
+                        <input type="tel" id="reg-phone" placeholder="+33 6 00 00 00 00">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password <span class="required">*</span></label>
+                        <div class="password-wrapper">
+                            <input type="password" id="reg-password" placeholder="At least 8 characters" required>
+                            <span class="eye-icon">👁️</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirm password <span class="required">*</span></label>
+                        <div class="password-wrapper">
+                            <input type="password" id="reg-confirm" placeholder="Repeat your password" required>
+                            <span class="eye-icon">👁️</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Create my account</button>
+                </form>
+
+                <p class="footer-link">Already have an account? <a href="index.html">Sign in</a></p>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        // On écoute la soumission du formulaire et on lance la fonction register()
+        document.getElementById('register-form').addEventListener('submit', register);
+    </script>
+</body>
+</html>
